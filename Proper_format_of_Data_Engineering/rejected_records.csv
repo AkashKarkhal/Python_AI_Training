@@ -1,0 +1,6 @@
+Order_ID,Customer_ID,Customer_Name,Email,Order_Date,Product_Category,Quantity,Unit_Price,State,Reject_Reason
+ORD1012,C1012,Amanda White,amanda.white@email.com,2024-11-10,Furniture,1,18000,Karnataka,Duplicate Order ID
+ORD1001,C1001,John Smith,john.smith@email.com,2024-01-15,Electronics,3,15500,Maharashtra,Duplicate Order ID
+ORD1002,C1002,Mary Jones,mary.jones@email.com,2024-02-20,Furniture,2,26000,Karnataka,Duplicate Order ID
+ORD1003,C1003,David Lee,david.lee@email,2024-03-10,Electronics,3,5000,Tamil Nadu,Invalid Email
+ORD1014,C1014,Lisa Harris,,2024-12-05,Books,5,450,Tamil Nadu,Invalid Email
